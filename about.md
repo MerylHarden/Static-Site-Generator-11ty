@@ -1,7 +1,20 @@
 ---
 layout: layout.liquid
 title: About
+permalink: /about/
 ---
 
-# About the 11ty **Boilerplate**
-<img class="about" alt="pine" src="/images/pine.png" width="50" />
+<div class="prose">
+
+# About this log
+
+ This log is written from the perspective of Astra Zane, Captain and Sole Crew of the exploratory vessel Somnium
+
+{% logCallout "Observation" "The radio burst repeated every 113 seconds."%}
+
+## What you will find here
+
+- Planetfall notes  
+- Reflections on uncertainty 
+
+</div>

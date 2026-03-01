@@ -1,7 +1,41 @@
 ---
 layout: layout.liquid
-title: 11ty Boilerplate
+title: Home
 ---
 
-<h1>Yet Another 11ty <strong>Boilerplate</strong></h1>
-<img alt="pine" src="/images/pine.png" width="50" />
+<section class="hero">
+  <div class="hero__kicker">Field Journal</div>
+  <h1 class="hero__title">Hello, Universe</h1>
+  <p class="hero__text">
+    Welcome to my personal record of the human drift across the infinite cosmos
+  </p>
+</section>
+
+<!-- AI citation:
+         Model: DeepSeek-V3.2
+         Prompt: "Please give me two blog posts that are written from the perspective of a lone human interstellar explorer."
+    -->
+
+<section class="grid" aria-label="Blog posts">
+  <article class="card">
+    <h2 class="card__title">
+      <a class="card__link" href="/posts/long-now/">The Long Now</a>
+    </h2>
+    <p class="card__meta">Stardate: 2198.217 (Earth Relative) <br>
+Location: 12 Light-Years from Sol, en route to the Tau Ceti system.</p>
+    <p class="card__excerpt">The coffee is finally gone. I’ve been rationing the last vacuum-sealed packet of Blue Mountain for three months, saving it for a milestone...</p>
+    <a class="button" href="/posts/long-now/">Read full log</a>
+  </article>
+
+  <article class="card">
+    <h2 class="card__title">
+      <a class="card__link" href="/posts/whisper-static/">The Whisper in the Static</a>
+    </h2>
+    <p class="card__meta">Stardate: 2201.042 (Earth Relative)<br>
+Location: Tau Ceti System, Outer Debris Disk</p>
+    <p class="card__excerpt">Deceleration is complete. I’m here.
+
+Tau Ceti. A star, right there, close enough that I have to squint past its glare through the thickest filters of the observation port...</p>
+    <a class="button" href="/posts/whisper-static/">Read full log</a>
+  </article>
+</section>

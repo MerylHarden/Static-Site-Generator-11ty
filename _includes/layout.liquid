@@ -1,22 +1,43 @@
 ---
-title: 11ty Boilerplate
+title: Cosmic Exploration
 ---
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ title }}</title>
-  <link rel="stylesheet" href="/styles/screen.css">
-</head>
-<body>
-  <nav>
-    <ul>
-      <li><a href="/" title="Go home">Home</a></li>
-      <li><a href="/about/" title="About the boilerplate">About</a></li>
-    </ul>
-  </nav>
-    {{ content }}
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/styles/screen.css" />
+
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a class="brand__title" href="/">Cosmic Exploration</a>
+          <div class="brand__tag">Interstellar Musings</div>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__link" href="/">Home</a>
+          <a class="nav__link" href="/about/">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-line">Status: alive · Signal: steady</p>
+        <p class="footer-line small">© {{ "now" | date: "%Y" }} Cosmic Exploration</p>
+      </div>
+    </footer>
+  </body>
 </html>
